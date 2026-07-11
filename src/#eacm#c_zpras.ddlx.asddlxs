@@ -1,0 +1,41 @@
+@Metadata.layer: #CUSTOMER
+annotate entity /EACM/C_Zpras with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Agent/company master', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Zcdaz;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Bukrs;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
+  Erdat;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }], selectionField: [{ position: 40 }] }
+  Ztman;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }], selectionField: [{ position: 50 }] }
+  Zdtin;
+
+  @UI: { lineItem: [{ position: 60 }], identification: [{ position: 60 }] }
+  Zdtfi;
+
+  @UI: { lineItem: [{ position: 70 }], identification: [{ position: 70 }] }
+  Zstre;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

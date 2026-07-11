@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type /EACM/PRAA",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "/eacm/praa",
+  "sapObjectType": "/eacm/praa",
+  "rootNode": true
+}

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>/EACM/ZPPAR</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>/EACM/DEC5_2</DOMNAME>
+    <HEADLEN>26</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>19</SCRLEN2>
+    <SCRLEN3>26</SCRLEN3>
+    <DDTEXT>Percent of participation</DDTEXT>
+    <REPTEXT>Percent of participation</REPTEXT>
+    <SCRTEXT_S>% particip</SCRTEXT_S>
+    <SCRTEXT_M>% of participation</SCRTEXT_M>
+    <SCRTEXT_L>Percent of participation</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Percentuale di partecipazione</DDTEXT>
+     <REPTEXT>percentuale partecipazione</REPTEXT>
+     <SCRTEXT_S>perc.part.</SCRTEXT_S>
+     <SCRTEXT_M>percentuale partec.</SCRTEXT_M>
+     <SCRTEXT_L>percentuale partecipazione</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

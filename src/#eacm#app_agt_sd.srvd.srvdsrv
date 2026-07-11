@@ -1,0 +1,8 @@
+@EndUserText.label: 'eACM Agent Master'
+define service /EACM/APP_AGT_SD {
+  expose /EACM/C_ZPRAA;
+  expose /EACM/C_Zprsc;
+  expose /EACM/C_Zpras;
+  expose /EACM/C_Zpr35;
+  expose /EACM/C_ZPRCN;
+}

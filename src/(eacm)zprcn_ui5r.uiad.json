@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Maintain agent's contract"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.app.zprcn"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_42CA62C64DDB1D46C028BDC6906B32E301A21EC9_TM",
+    "semanticObject": "ZEACM_ZPRCN",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_42CA62C64DDB1D46C028BDC6906B32E301A21EC9_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Maintain agent's contract"
+      }
+    }
+  ]
+}

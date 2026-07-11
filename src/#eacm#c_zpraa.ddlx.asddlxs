@@ -1,0 +1,190 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Agent',
+  typeNamePlural: 'Agents',
+  title: { type: #STANDARD, value: 'Zcdaz' },
+  description: { type: #STANDARD, value: 'Name1' }
+}
+annotate entity /EACM/C_ZPRAA with
+{
+  @UI.facet: [
+    { id: 'General',    type: #IDENTIFICATION_REFERENCE, label: 'Basic Data',       position: 10 },
+    { id: 'RegData',    type: #FIELDGROUP_REFERENCE,     label: 'Registration',     position: 20, targetQualifier: 'Reg' },
+    { id: 'OtherData',  type: #FIELDGROUP_REFERENCE,     label: 'Other Data',       position: 30, targetQualifier: 'Other' },
+    { id: 'Members',    type: #LINEITEM_REFERENCE,       label: 'Member Data',      position: 40, targetElement: '_Member' },
+    { id: 'AgentCo',    type: #LINEITEM_REFERENCE,       label: 'Agent/Company',    position: 50, targetElement: '_CompanyAssignment' },
+    { id: 'Mandates',   type: #LINEITEM_REFERENCE,       label: 'Mandates',         position: 60, targetElement: '_Mandate' },
+    { id: 'Contracts',  type: #LINEITEM_REFERENCE,       label: 'Contracts',        position: 65, targetElement: '_Contract' },
+    { id: 'Admin',      type: #FIELDGROUP_REFERENCE,     label: 'Administration',   position: 70, targetQualifier: 'Admin' }
+  ]
+
+  @UI: { lineItem: [{ position: 10, importance: #HIGH }],
+         identification: [{ position: 10 }],
+         selectionField: [{ position: 10 }] }
+  @EndUserText.label: 'Agent Code'
+  Zcdaz;
+
+  @UI: { lineItem: [{ position: 20, importance: #HIGH }],
+         identification: [{ position: 20 }],
+         selectionField: [{ position: 20 }] }
+  @EndUserText.label: 'Validity Date'
+  Erdat;
+
+  @UI: { lineItem: [{ position: 30, importance: #HIGH }],
+         identification: [{ position: 30 }] }
+  @EndUserText.label: 'Name'
+  Name1;
+
+  @UI: { lineItem: [{ position: 40, importance: #MEDIUM }],
+         identification: [{ position: 40 }] }
+  @EndUserText.label: 'Name 2'
+  Name2;
+
+  @UI: { lineItem: [{ position: 50, importance: #MEDIUM }],
+         identification: [{ position: 50 }],
+         selectionField: [{ position: 50 }] }
+  @EndUserText.label: 'Customer'
+  Kunnr;
+
+  @UI: { identification: [{ position: 60 }] }
+  @EndUserText.label: 'Macro Site'
+  Zwerks;
+
+  @UI: { lineItem: [{ position: 70, importance: #MEDIUM }],
+         identification: [{ position: 70 }],
+         selectionField: [{ position: 70 }] }
+  @EndUserText.label: 'Company Code'
+  Bukrs;
+
+  @UI: { lineItem: [{ position: 80, importance: #MEDIUM, criticality: 'StatusCriticality' }],
+         identification: [{ position: 80 }],
+         selectionField: [{ position: 80 }] }
+  @EndUserText.label: 'Status'
+  Zstre;
+
+  @UI.hidden: true
+  StatusCriticality;
+
+  @UI: { identification: [{ position: 90 }] }
+  @EndUserText.label: 'E-Mail'
+  Mailaddress;
+
+  @UI: { fieldGroup: [{ qualifier: 'Reg', position: 10 }] }
+  @EndUserText.label: 'Albo/Register Entry'
+  Zalage;
+
+  @UI: { fieldGroup: [{ qualifier: 'Reg', position: 20 }] }
+  @EndUserText.label: 'CCIAA Entry'
+  Zccia;
+
+  @UI: { fieldGroup: [{ qualifier: 'Reg', position: 30 }] }
+  @EndUserText.label: 'Court Registration'
+  Ztrib;
+
+  @UI: { fieldGroup: [{ qualifier: 'Reg', position: 40 }] }
+  @EndUserText.label: 'ENASARCO Register'
+  Zmena;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 10 }] }
+  @EndUserText.label: 'Vendor'
+  Lifnr;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 20 }] }
+  @EndUserText.label: 'Sales Office'
+  Vkbur;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 30 }] }
+  @EndUserText.label: 'Sales Group'
+  Vkgrp;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 40 }] }
+  @EndUserText.label: 'Sales Organization'
+  Vkorg;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 50 }] }
+  @EndUserText.label: 'Agent Type'
+  Ztpag;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 60 }] }
+  @EndUserText.label: 'Company Type'
+  Ztsoc;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 70 }] }
+  @EndUserText.label: 'Currency'
+  Zwage;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 80 }] }
+  @EndUserText.label: 'ENASARCO Subject'
+  Zsena;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 90 }] }
+  @EndUserText.label: 'FIRR Subject'
+  Zsfir;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 100 }] }
+  @EndUserText.label: 'Fund of Guarantee'
+  Zsfon;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 110 }] }
+  @EndUserText.label: 'Sub-Agent'
+  Zsubag;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 120 }] }
+  @EndUserText.label: 'Partners Count'
+  Znsoc;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 130 }] }
+  @EndUserText.label: 'Text Code'
+  Zcdtxt;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 140 }] }
+  @EndUserText.label: 'Previous Code'
+  Zcodpre;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 150 }] }
+  @EndUserText.label: 'ENASARCO Number'
+  Znoena;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 160 }] }
+  @EndUserText.label: 'Stamp Duty'
+  Bollo;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 170 }] }
+  @EndUserText.label: 'Document Type'
+  Blart;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 180 }] }
+  @EndUserText.label: 'ND Document Type'
+  Ndblart;
+
+  @UI: { fieldGroup: [{ qualifier: 'Other', position: 190 }] }
+  @EndUserText.label: 'Study'
+  Study;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 10 }] }
+  @EndUserText.label: 'Changed By (Legacy)'
+  Zcamd;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 20 }] }
+  @EndUserText.label: 'Change Date (Legacy)'
+  Zdtmd;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 30 }] }
+  @EndUserText.label: 'Transaction Code'
+  Tcode;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 40 }] }
+  CreatedBy;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 50 }] }
+  CreatedAt;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 60 }] }
+  ChangedBy;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 70 }] }
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

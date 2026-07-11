@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "eACM Agent Master",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Agent Master"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.agent.master"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6677FDD0E7514AEFE70EDBE0091A4BED349623DF_TM",
+    "semanticObject": "EACMAgent",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6677FDD0E7514AEFE70EDBE0091A4BED349623DF_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Agent Master"
+      }
+    }
+  ]
+}

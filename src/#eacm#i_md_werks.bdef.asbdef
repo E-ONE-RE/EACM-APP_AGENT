@@ -1,0 +1,47 @@
+managed implementation in class /EACM/BP_I_MD_WERKS unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_MD_WERKS alias /eacm/iMdWerks
+persistent table /EACM/MD_WERKS
+extensible
+draft table /EACM/MD_WERKS_D
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Zwerks;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   ChangedBy,
+   ChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Zwerks;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /EACM/MD_WERKS corresponding extensible
+  {
+    Zwerks = ZWERKS;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    ChangedBy = CHANGED_BY;
+    ChangedAt = CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

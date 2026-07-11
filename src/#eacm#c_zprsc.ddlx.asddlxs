@@ -1,0 +1,103 @@
+@Metadata.layer: #CUSTOMER
+annotate entity /EACM/C_Zprsc with
+{
+  @UI.facet: [
+    { id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'General', position: 10 },
+    { id: 'Dates',   type: #FIELDGROUP_REFERENCE, targetQualifier: 'Dates', label: 'Dates', position: 20 },
+    { id: 'Admin',   type: #FIELDGROUP_REFERENCE, targetQualifier: 'Admin', label: 'Change History', position: 30 }
+  ]
+
+  @UI.hidden: true
+  MemberUuid;
+
+  @UI.hidden: true
+  Zcdaz;
+
+  @UI.hidden: true
+  Erdat;
+
+  @UI: { lineItem: [{ position: 10, importance: #HIGH }], identification: [{ position: 10 }] }
+  @EndUserText.label: 'ENASARCO Register'
+  Zmena;
+
+  @UI: { lineItem: [{ position: 20, importance: #HIGH }], identification: [{ position: 20 }] }
+  @EndUserText.label: 'Name'
+  Name1;
+
+  @UI: { lineItem: [{ position: 30, importance: #MEDIUM }], identification: [{ position: 30 }] }
+  @EndUserText.label: 'Name 2'
+  Name2;
+
+  @UI: { lineItem: [{ position: 40, importance: #MEDIUM }], identification: [{ position: 40 }], fieldGroup: [{ qualifier: 'Dates', position: 10 }] }
+  @EndUserText.label: 'Date of Birth'
+  Zdtna;
+
+  @UI: { lineItem: [{ position: 50, importance: #LOW }], identification: [{ position: 50 }] }
+  @EndUserText.label: 'Birth Place'
+  Zluna;
+
+  @UI: { lineItem: [{ position: 60, importance: #LOW }], identification: [{ position: 60 }] }
+  @EndUserText.label: 'Country'
+  Land1;
+
+  @UI: { lineItem: [{ position: 70, importance: #LOW }], identification: [{ position: 70 }] }
+  @EndUserText.label: 'Region'
+  Bland;
+
+  @UI: { lineItem: [{ position: 80, importance: #LOW }], identification: [{ position: 80 }] }
+  @EndUserText.label: 'Sex'
+  Zsess;
+
+  @UI: { lineItem: [{ position: 90, importance: #HIGH }], identification: [{ position: 90 }] }
+  @EndUserText.label: 'Tax Code'
+  Stcd1;
+
+  @UI: { lineItem: [{ position: 100, importance: #HIGH }], identification: [{ position: 100 }] }
+  @EndUserText.label: 'Shareholding %'
+  Zppar;
+
+  @UI: { lineItem: [{ position: 110, importance: #HIGH }], identification: [{ position: 110 }], fieldGroup: [{ qualifier: 'Dates', position: 20 }] }
+  @EndUserText.label: 'Entry Date'
+  Zdtin;
+
+  @UI: { lineItem: [{ position: 120, importance: #HIGH }], identification: [{ position: 120 }], fieldGroup: [{ qualifier: 'Dates', position: 30 }] }
+  @EndUserText.label: 'End Date'
+  Zdtfi;
+
+  @UI: { lineItem: [{ position: 130, importance: #MEDIUM }], identification: [{ position: 130 }] }
+  @EndUserText.label: 'Record State'
+  Zstre;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 10 }] }
+  Zaucr;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 20 }] }
+  Zdtcr;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 30 }] }
+  Zorcr;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 40 }] }
+  Zcamd;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 50 }] }
+  Zdtmd;
+
+  @UI: { fieldGroup: [{ qualifier: 'Admin', position: 60 }] }
+  Zormd;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

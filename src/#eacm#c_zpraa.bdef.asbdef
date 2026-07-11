@@ -1,0 +1,27 @@
+projection;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for /EACM/C_ZPRAA alias Zpraa
+extensible
+use etag
+{
+  use create; use update; use delete;
+  use action Edit; use action Activate;
+  use action Discard; use action Resume; use action Prepare;
+  use action Suspend; use action Reactivate; use action Cancel;
+  use association _Member { create; with draft; }
+  use association _CompanyAssignment { with draft; }
+}
+
+define behavior for /EACM/C_Zprsc alias Zprsc
+{
+  use update; use delete;
+  use association _Agent { with draft; }
+}
+
+define behavior for /EACM/C_Zpras alias Zpras
+{
+  use association _Agent { with draft; }
+}

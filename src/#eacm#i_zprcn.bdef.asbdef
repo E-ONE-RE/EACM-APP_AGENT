@@ -1,0 +1,112 @@
+managed implementation in class /EACM/BP_I_ZPRCN unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_ZPRCN alias /eacm/iZprcn
+persistent table /EACM/PRCN
+extensible
+draft table /EACM/ZPRCN_D
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Zcdaz,
+   Bukrs,
+   Zcdco;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   ChangedBy,
+   ChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Zcdaz,
+   Bukrs,
+   Zcdco;
+
+
+  create;
+  update;
+  delete;
+
+  validation validateContractDates on save { create; update; field Zdtin, Zdtfi; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare { validation validateContractDates; }
+
+  mapping for /EACM/PRCN corresponding extensible
+  {
+    Zcdaz = ZCDAZ;
+    Bukrs = BUKRS;
+    Zcdco = ZCDCO;
+    Ztman = ZTMAN;
+    Zdtin = ZDTIN;
+    Zdtfi = ZDTFI;
+    Ztprv = ZTPRV;
+    Zsca1 = ZSCA1;
+    Zpan1 = ZPAN1;
+    Zsca2 = ZSCA2;
+    Zpan2 = ZPAN2;
+    Zsca3 = ZSCA3;
+    Zpan3 = ZPAN3;
+    Zsca4 = ZSCA4;
+    Zpan4 = ZPAN4;
+    Zsind = ZSIND;
+    Zaasc = ZAASC;
+    Zapnc = ZAPNC;
+    Zstre = ZSTRE;
+    Zsubt = ZSUBT;
+    Zsubt2 = ZSUBT2;
+    Zaucr = ZAUCR;
+    Zdtcr = ZDTCR;
+    Zorcr = ZORCR;
+    Zcamd = ZCAMD;
+    Zdtmd = ZDTMD;
+    Zormd = ZORMD;
+    Zprsc = ZPRSC;
+    Zpan5 = ZPAN5;
+    Znonc = ZNONC;
+    Zclpr1 = ZCLPR1;
+    Zimpf1 = ZIMPF1;
+    Zclpr2 = ZCLPR2;
+    Zimpf2 = ZIMPF2;
+    Vkorg = VKORG;
+    Vtweg = VTWEG;
+    Ztclose = ZTCLOSE;
+    Zdatamin = ZDATAMIN;
+    ZclprCf = ZCLPR_CF;
+    Zmescong = ZMESCONG;
+    Zdtconf = ZDTCONF;
+    Zmingar = ZMINGAR;
+    Zmasgar = ZMASGAR;
+    Zdurmes = ZDURMES;
+    ZclprM = ZCLPR_M;
+    Zggest = ZGGEST;
+    Erdat = ERDAT;
+    Znfxa = ZNFXA;
+    Ztprv2 = ZTPRV2;
+    ZtprvPec = ZTPRV_PEC;
+    ZtprvPec2 = ZTPRV_PEC2;
+    ZtprvMm2 = ZTPRV_MM2;
+    Zfiscmtp = ZFISCMTP;
+    Waers = WAERS;
+    Zfiscmdt = ZFISCMDT;
+    Zdtif1 = ZDTIF1;
+    Zdtff1 = ZDTFF1;
+    Zdtif2 = ZDTIF2;
+    Zdtff2 = ZDTFF2;
+    Mwskz = MWSKZ;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    ChangedBy = CHANGED_BY;
+    ChangedAt = CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

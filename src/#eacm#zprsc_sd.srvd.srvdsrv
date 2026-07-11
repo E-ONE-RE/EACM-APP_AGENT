@@ -1,0 +1,5 @@
+@EndUserText.label: 'Agent/Partner Registry Service'
+define service /EACM/ZPRSC_SD {
+  expose /EACM/C_Zprsc;
+  expose /EACM/C_ZPRAA;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Macro Site"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.cust.mdwerks"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6CA073F20E2BB7C2C3842477A2F6664C9119A900_TM",
+    "semanticObject": "ZEACM_MD_WERKS",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6CA073F20E2BB7C2C3842477A2F6664C9119A900_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Macro Site"
+      }
+    }
+  ]
+}

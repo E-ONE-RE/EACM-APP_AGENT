@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "eACM Agent Master Data Fiori App",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Agent Master Data"
+  },
+  "ui5AppDetails": {
+    "appId": "zeacm_agent"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_73F4D78D6230FF41DED3DCCE8FF7598FF0FF1E1F_TM",
+    "semanticObject": "EACMAgent",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_73F4D78D6230FF41DED3DCCE8FF7598FF0FF1E1F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Agent Master Data"
+      }
+    }
+  ]
+}

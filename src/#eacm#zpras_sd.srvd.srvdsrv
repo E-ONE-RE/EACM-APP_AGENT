@@ -1,0 +1,4 @@
+@EndUserText.label: 'Agent/Company Service'
+define service /EACM/ZPRAS_SD {
+  expose /EACM/C_Zpras;
+}

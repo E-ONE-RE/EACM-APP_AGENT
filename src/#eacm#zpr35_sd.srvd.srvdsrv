@@ -1,0 +1,4 @@
+@EndUserText.label: 'Company Assignment Service'
+define service /EACM/ZPR35_SD {
+  expose /EACM/C_Zpr35;
+}

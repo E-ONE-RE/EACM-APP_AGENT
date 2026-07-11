@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "eACM Member Master",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Member Master"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.member.master"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3D6A7247C6851EF78F6DC7A5FEA7DB5BEE551980_TM",
+    "semanticObject": "EACMMember",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3D6A7247C6851EF78F6DC7A5FEA7DB5BEE551980_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Member Master"
+      }
+    }
+  ]
+}

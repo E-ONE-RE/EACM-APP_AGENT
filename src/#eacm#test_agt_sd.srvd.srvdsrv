@@ -1,0 +1,5 @@
+@EndUserText.label: 'Test Agent Service'
+define service /EACM/TEST_AGT_SD {
+  expose /EACM/C_ZPRAA;
+  expose /EACM/C_Zprsc;
+}

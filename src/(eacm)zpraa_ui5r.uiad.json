@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Agent management"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.app.zpraa"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_932578EC60EDB1C08A82D7BB71160CC8DDBCF32A_TM",
+    "semanticObject": "ZEACM_ZPRAA",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_932578EC60EDB1C08A82D7BB71160CC8DDBCF32A_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Agent management"
+      }
+    }
+  ]
+}

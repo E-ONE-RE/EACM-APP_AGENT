@@ -1,0 +1,127 @@
+managed implementation in class /EACM/BP_I_ZPRAA unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_ZPRAA alias Zpraa
+persistent table /eacm/zpraa
+extensible
+draft table /eacm/zpraa_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+
+  create ( authorization : global ); update; delete;
+
+  field ( mandatory : create ) Zcdaz, Erdat;
+  field ( readonly:update ) Zcdaz, Erdat;
+  field ( readonly ) CreatedBy, CreatedAt, ChangedBy, ChangedAt, LocalLastChangedAt, StatusCriticality;
+  field ( readonly ) Name1, Name2;
+
+  mapping for /eacm/zpraa corresponding extensible
+  {
+    Zcdaz = ZCDAZ; Erdat = ERDAT; Zalage = ZALAGE; Zccia = ZCCIA;
+    Ztrib = ZTRIB; Lifnr = LIFNR; Zsena = ZSENA; Zsfir = ZSFIR;
+    Zsfon = ZSFON; Ztpag = ZTPAG; Ztsoc = ZTSOC; Znsoc = ZNSOC;
+    Zstre = ZSTRE; Name1 = NAME1; Vkbur = VKBUR; Vkgrp = VKGRP;
+    Kunnr = KUNNR; Name2 = NAME2; Zwage = ZWAGE; Zcodpre = ZCODPRE;
+    Znoena = ZNOENA; Zcdtxt = ZCDTXT; Zmena = ZMENA; Zsubag = ZSUBAG;
+    Bukrs = BUKRS; Mailaddress = MAILADDRESS; Zcamd = ZCAMD;
+    Tcode = TCODE; Zdtmd = ZDTMD; Bollo = BOLLO; Blart = BLART;
+    Ndblart = NDBLART; Study = STUDY; Vkorg = VKORG; Zwerks = ZWERKS;
+    CreatedBy = CREATED_BY; CreatedAt = CREATED_AT;
+    ChangedBy = CHANGED_BY; ChangedAt = CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+
+
+  draft action Edit;
+  draft action Activate;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare
+  {
+    validation validateValidityDate;
+    validation validateAgentFields;
+    validation validateMembers;
+    validation Zprsc~validateMemberFields;
+  }
+
+  action Suspend result [1] $self;
+  action Reactivate result [1] $self;
+  action Cancel result [1] $self;
+
+  validation validateValidityDate on save { create; }
+  validation validateAgentFields on save { create; update; }
+  validation validateMembers on save { create; update; }
+
+  association _Member { create; with draft; }
+  association _CompanyAssignment { internal create; with draft; }
+}
+
+define behavior for /EACM/I_Zpras alias Zpras
+persistent table /eacm/zpras
+draft table /eacm/zpras_d
+etag master LocalLastChangedAt
+lock dependent by _Agent
+authorization dependent by _Agent
+{
+  update;
+  delete;
+  field ( readonly ) Zcdaz, Bukrs, Erdat, Ztman, Zdtin, Zdtfi, Zstre;
+  field ( readonly ) CreatedBy, CreatedAt, ChangedBy, ChangedAt, LocalLastChangedAt;
+
+  mapping for /eacm/zpras
+  {
+    Zcdaz = zcdaz;
+    Bukrs = bukrs;
+    Erdat = erdat;
+    Ztman = ztman;
+    Zdtin = zdtin;
+    Zdtfi = zdtfi;
+    Zstre = zstre;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    ChangedBy = changed_by;
+    ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  association _Agent { with draft; }
+}
+
+define behavior for /EACM/I_Zprsc alias Zprsc
+persistent table /eacm/zprsc
+draft table /eacm/zprsc_d
+etag master LocalLastChangedAt
+lock dependent by _Agent
+authorization dependent by _Agent
+{
+  field ( numbering:managed, readonly ) MemberUuid;
+  field ( readonly ) CreatedBy, CreatedAt, ChangedBy, ChangedAt, LocalLastChangedAt;
+  field ( readonly:update ) Zcdaz, Erdat;
+  field ( features : instance ) Zmena, Name1, Name2, Zdtna, Zluna, Land1, Bland,
+    Zsess, Stcd1, Zppar, Zdtin, Zdtfi, Zstre;
+
+  determination setMemberEntryDate on modify { create; }
+  validation validateMemberFields on save { create; update; }
+
+  mapping for /eacm/zprsc corresponding
+  {
+    MemberUuid = member_uuid;
+    Zcdaz = zcdaz; Erdat = erdat; Zmena = zmena;
+    Name1 = name1; Name2 = name2; Zdtna = zdtna; Zluna = zluna;
+    Land1 = land1; Bland = bland; Zsess = zsess; Stcd1 = stcd1;
+    Zppar = zppar; Zdtin = zdtin; Zdtfi = zdtfi; Zstre = zstre;
+    Zaucr = zaucr; Zdtcr = zdtcr; Zorcr = zorcr; Zcamd = zcamd;
+    Zdtmd = zdtmd; Zormd = zormd;
+    CreatedBy = created_by; CreatedAt = created_at;
+    ChangedBy = changed_by; ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  update; delete;
+
+  association _Agent { with draft; }
+}

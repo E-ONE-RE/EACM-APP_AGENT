@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type /EACM/MD_WERKS",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "/EACM/MD_WERKS",
+  "sapObjectType": "/EACM/MD_WERKS",
+  "rootNode": true
+}
