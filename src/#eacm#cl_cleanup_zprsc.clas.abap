@@ -4,6 +4,8 @@ CLASS /eacm/cl_cleanup_zprsc DEFINITION
 
   PUBLIC SECTION.
     INTERFACES if_oo_adt_classrun.
+protected section.
+private section.
 ENDCLASS.
 
 

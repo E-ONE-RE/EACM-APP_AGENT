@@ -1,33 +1,34 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "eACM Company Assignment",
+    "description": "ZPR35",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Company Assignment"
+    "targetMappingTitle": "ENASARCO Registration Number"
   },
   "ui5AppDetails": {
     "appId": "eacm.company.assign"
   },
   "navigation": {
-    "targetMappingId": "UI5R_63649B585B31A12D40BD70B877688A85202E29B5_TM",
+    "targetMappingId": "/EACM/COMASSGN_UI5R_TM",
     "semanticObject": "EACMCompanyAssign",
-    "action": "manage",
+    "action": "display",
     "desktop": true,
     "tablet": true,
     "phone": true
   },
   "tiles": [
     {
-      "id": "UI5R_63649B585B31A12D40BD70B877688A85202E29B5_AL",
+      "id": "/EACM/COMASSGN_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Company Assignment"
+        "title": "ENASARCO Registration Number",
+        "subtitle": "ZPR35"
       }
     }
   ]

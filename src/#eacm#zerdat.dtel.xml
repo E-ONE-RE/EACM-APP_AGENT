@@ -26,10 +26,10 @@
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
      <DDTEXT>Data inserimento record</DDTEXT>
-     <REPTEXT>Data validità</REPTEXT>
-     <SCRTEXT_S>Data val.</SCRTEXT_S>
-     <SCRTEXT_M>Data val.</SCRTEXT_M>
-     <SCRTEXT_L>Data validità</SCRTEXT_L>
+     <REPTEXT>Data ins.</REPTEXT>
+     <SCRTEXT_S>Data ins.</SCRTEXT_S>
+     <SCRTEXT_M>Data ins. rec.</SCRTEXT_M>
+     <SCRTEXT_L>Data inserim. record</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

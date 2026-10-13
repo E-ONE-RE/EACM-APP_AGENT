@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Nota 1</DDTEXT>
+     <REPTEXT>Nota 1</REPTEXT>
+     <SCRTEXT_S>Nota 1</SCRTEXT_S>
+     <SCRTEXT_M>Nota 1</SCRTEXT_M>
+     <SCRTEXT_L>Nota 1</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

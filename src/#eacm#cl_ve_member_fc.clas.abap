@@ -1,6 +1,8 @@
 CLASS /eacm/cl_ve_member_fc DEFINITION PUBLIC FINAL CREATE PUBLIC.
   PUBLIC SECTION.
     INTERFACES if_sadl_exit_calc_element_read.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
 ENDCLASS.
 
 

@@ -10,7 +10,9 @@ annotate entity /EACM/C_Zprsc with
   @UI.hidden: true
   MemberUuid;
 
-  @UI.hidden: true
+//  @UI.hidden: true
+  @UI: { lineItem: [{ position: 5, importance: #HIGH }], identification: [{ position: 5 }] }
+//  @EndUserText.label: 'Agent Code'
   Zcdaz;
 
   @UI.hidden: true

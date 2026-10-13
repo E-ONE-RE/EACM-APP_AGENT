@@ -1,7 +1,7 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "eACM Agent Master",
+    "description": "Agent Master Data",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
@@ -11,10 +11,10 @@
     "targetMappingTitle": "Agent Master"
   },
   "ui5AppDetails": {
-    "appId": "eacm.agent.master"
+    "appId": "eacm.agtmaster"
   },
   "navigation": {
-    "targetMappingId": "UI5R_6677FDD0E7514AEFE70EDBE0091A4BED349623DF_TM",
+    "targetMappingId": "/EACM/AGTMASTER_UI5R_TM",
     "semanticObject": "EACMAgent",
     "action": "manage",
     "desktop": true,
@@ -23,7 +23,7 @@
   },
   "tiles": [
     {
-      "id": "UI5R_6677FDD0E7514AEFE70EDBE0091A4BED349623DF_AL",
+      "id": "/EACM/AGTMASTER_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {

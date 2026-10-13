@@ -14,6 +14,8 @@ CLASS lhc_zpraa DEFINITION INHERITING FROM cl_abap_behavior_handler.
       IMPORTING keys FOR zpraa~validatemembers.
     METHODS get_global_authorizations FOR GLOBAL AUTHORIZATION
       IMPORTING REQUEST requested_authorizations FOR zpraa RESULT result.
+    METHODS setcustomernames FOR DETERMINE ON MODIFY
+       keys FOR zpraa~setcustomernames.
 ENDCLASS.
 
 CLASS lhc_zpraa IMPLEMENTATION.
@@ -313,6 +315,45 @@ CLASS lhc_zpraa IMPLEMENTATION.
     result-%create = if_abap_behv=>auth-allowed.
     result-%update = if_abap_behv=>auth-allowed.
     result-%delete = if_abap_behv=>auth-allowed.
+  ENDMETHOD.
+
+  METHOD setCustomerNames.
+
+    "Legge KUNNR dal buffer RAP, quindi funziona anche sul draft
+    READ ENTITIES OF /eacm/i_zpraa IN LOCAL MODE
+      ENTITY zpraa
+        FIELDS ( kunnr )
+        WITH CORRESPONDING #( keys )
+      RESULT DATA(agents).
+
+    IF agents IS INITIAL.
+      RETURN.
+    ENDIF.
+
+*    SORT customers BY kunnr.
+
+    LOOP AT agents ASSIGNING FIELD-SYMBOL(<agent>).
+
+      <agent>-kunnr = |{ <agent>-kunnr ALPHA = IN }|.
+
+      "Versione per S/4HANA on-premise/private cloud
+      SELECT SINGLE FROM /eacm/bp_cache
+        FIELDS business_partner, first_name, last_name
+        WHERE business_partner = @<agent>-kunnr
+        INTO @DATA(lv_customers).
+      IF sy-subrc = 0.
+        <agent>-name1 = lv_customers-first_name && lv_customers-last_name.
+*        <agent>-name2 = lv_customers-name2.
+      ENDIF.
+
+    ENDLOOP.
+
+    "Aggiorna il buffer transazionale RAP, non direttamente la tabella
+    MODIFY ENTITIES OF /eacm/i_zpraa IN LOCAL MODE
+      ENTITY zpraa
+        UPDATE FIELDS ( name1 )
+        WITH CORRESPONDING #( agents ).
+
   ENDMETHOD.
 
 ENDCLASS.

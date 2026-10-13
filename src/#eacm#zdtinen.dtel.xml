@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Data inizio calcolo Enasarco</DDTEXT>
-     <REPTEXT>Data inizio calcolo Enasarco</REPTEXT>
-     <SCRTEXT_S>data in</SCRTEXT_S>
-     <SCRTEXT_M>data inizio</SCRTEXT_M>
-     <SCRTEXT_L>data inizio calcolo Enasarco</SCRTEXT_L>
+     <DDTEXT>Data inizio</DDTEXT>
+     <REPTEXT>Data inizio</REPTEXT>
+     <SCRTEXT_S>Data in.</SCRTEXT_S>
+     <SCRTEXT_M>Data inizio</SCRTEXT_M>
+     <SCRTEXT_L>Data inizio</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

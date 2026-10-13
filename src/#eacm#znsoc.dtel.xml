@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>N. soci con responsabilità illimitata</DDTEXT>
+     <REPTEXT>N.soci</REPTEXT>
+     <SCRTEXT_S>N.soci</SCRTEXT_S>
+     <SCRTEXT_M>N.soci</SCRTEXT_M>
+     <SCRTEXT_L>N. soci resp. illimitata</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

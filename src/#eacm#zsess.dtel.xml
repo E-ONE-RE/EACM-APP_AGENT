@@ -24,9 +24,9 @@
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
      <DDTEXT>Sesso</DDTEXT>
-     <SCRTEXT_S>sesso</SCRTEXT_S>
-     <SCRTEXT_M>sesso</SCRTEXT_M>
-     <SCRTEXT_L>sesso</SCRTEXT_L>
+     <SCRTEXT_S>Sesso</SCRTEXT_S>
+     <SCRTEXT_M>Sesso</SCRTEXT_M>
+     <SCRTEXT_L>Sesso</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

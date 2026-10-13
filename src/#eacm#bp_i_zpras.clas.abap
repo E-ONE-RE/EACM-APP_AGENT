@@ -5,8 +5,11 @@
 CLASS /eacm/bp_i_zpras DEFINITION
   PUBLIC FINAL
   CREATE PUBLIC.
+protected section.
+private section.
 ENDCLASS.
 
-CLASS /eacm/bp_i_zpras IMPLEMENTATION.
-ENDCLASS.
 
+
+CLASS /EACM/BP_I_ZPRAS IMPLEMENTATION.
+ENDCLASS.

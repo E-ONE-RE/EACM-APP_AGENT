@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Percentuale di partecipazione</DDTEXT>
-     <REPTEXT>percentuale partecipazione</REPTEXT>
-     <SCRTEXT_S>perc.part.</SCRTEXT_S>
-     <SCRTEXT_M>percentuale partec.</SCRTEXT_M>
-     <SCRTEXT_L>percentuale partecipazione</SCRTEXT_L>
+     <DDTEXT>Percentuale partecipazione</DDTEXT>
+     <REPTEXT>Percentuale partecipazione</REPTEXT>
+     <SCRTEXT_S>% partecip</SCRTEXT_S>
+     <SCRTEXT_M>% partecipazione</SCRTEXT_M>
+     <SCRTEXT_L>Percentuale partecipazione</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

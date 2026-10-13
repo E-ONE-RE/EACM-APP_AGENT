@@ -7,6 +7,7 @@ define root view entity /EACM/C_Zpr35
 {
   key Bukrs,
   key Zcdaz,
+      _Agente.Name1,
       Zdtfr,
       Zmena,
       Zdtin,

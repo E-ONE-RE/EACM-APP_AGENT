@@ -40,7 +40,22 @@ annotate view /EACM/C_ZPRCN with
     position: 10
   } ]
   @UI.fieldGroup: [{ qualifier: 'BasicData', position: 10 }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/I_ZPRAA_VH', element: 'Zcdaz' },
+      useForValidation: true
+  }]
   Zcdaz;
+  
+  @UI.identification: [ {
+    position: 15
+  } ]
+  @UI.lineItem: [ {
+    position: 15
+  } ]
+  @UI.selectionField: [ {
+    position: 15
+  } ]
+  Name1;
 
   @UI.identification: [ {
     position: 20
@@ -52,6 +67,10 @@ annotate view /EACM/C_ZPRCN with
     position: 20
   } ]
   @UI.fieldGroup: [{ qualifier: 'BasicData', position: 20 }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/C_T001', element: 'Bukrs' },
+      useForValidation: true
+  }]
   Bukrs;
 
   @UI.identification: [ {
@@ -434,6 +453,10 @@ annotate view /EACM/C_ZPRCN with
   //    position: 350
   //  } ]
   @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 10 }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/C_TVKO', element: 'Vkorg' },
+      useForValidation: true
+  }]
   Vkorg;
 
   @UI.identification: [ {
@@ -446,6 +469,10 @@ annotate view /EACM/C_ZPRCN with
   //    position: 360
   //  } ]
   @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 20 }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/C_TVTW', element: 'Vtweg' },
+      useForValidation: true
+  }]
   Vtweg;
 
   @UI.identification: [ {
@@ -470,6 +497,10 @@ annotate view /EACM/C_ZPRCN with
   //    position: 380
   //  } ]
   @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 40 }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/I_FACRUN_DATE_VH', element: 'Competence' },
+      useForValidation: true
+  }]
   Zdatamin;
 
   @UI.identification: [ {
@@ -481,7 +512,11 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 390
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 50 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 100, label: 'Final Settlement classification'  }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/I_ZCLPR_GAC_VH', element: 'Zclpr' },
+      useForValidation: true
+  }]
   ZclprCf;
 
   @UI.identification: [ {
@@ -493,7 +528,11 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 400
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 60 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 90, label: 'Final Settlement AAAAMM' }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/I_FACRUN_DATE_VH', element: 'Competence' },
+      useForValidation: true
+  }]
   Zmescong;
 
   @UI.identification: [ {
@@ -505,7 +544,7 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 410
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 90 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 110, label: 'Final Settlement done AAAAMM' }]
   Zdtconf;
 
   @UI.identification: [ {
@@ -517,7 +556,7 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 420
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 80 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 70, label: 'Guaranteed min. / Advance'}]
   Zmingar;
 
   @UI.identification: [ {
@@ -529,7 +568,7 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 430
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 110 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 80, label: 'Guaranteed max. / Advance' }]
   Zmasgar;
 
   @UI.identification: [ {
@@ -541,7 +580,7 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 440
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 100 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 50, label: 'Duration months' }]
   Zdurmes;
 
   @UI.identification: [ {
@@ -553,7 +592,11 @@ annotate view /EACM/C_ZPRCN with
   //  @UI.selectionField: [ {
   //    position: 450
   //  } ]
-  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 70 }]
+  @UI.fieldGroup: [{ qualifier: 'GuaranteedAdvanced', position: 60, label: 'Classification' }]
+  @Consumption.valueHelpDefinition: [{
+      entity: {name: '/EACM/I_ZCLPR_GA_VH', element: 'Zclpr' },
+      useForValidation: true
+  }]
   ZclprM;
 
   @UI.identification: [ {

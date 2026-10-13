@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Data inizio calcolo FISCM</DDTEXT>
+     <REPTEXT>Data inizio FISCM</REPTEXT>
+     <SCRTEXT_S>Data FISCM</SCRTEXT_S>
+     <SCRTEXT_M>Data inizio FISCM</SCRTEXT_M>
+     <SCRTEXT_L>Data inizio calcolo FISCM</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

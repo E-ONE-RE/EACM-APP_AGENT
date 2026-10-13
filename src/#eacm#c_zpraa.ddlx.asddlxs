@@ -31,7 +31,8 @@ annotate entity /EACM/C_ZPRAA with
   Erdat;
 
   @UI: { lineItem: [{ position: 30, importance: #HIGH }],
-         identification: [{ position: 30 }] }
+         identification: [{ position: 30 }],
+         selectionField: [{ position: 15 } ] }
   @EndUserText.label: 'Name'
   Name1;
 

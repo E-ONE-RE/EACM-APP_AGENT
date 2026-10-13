@@ -19,6 +19,19 @@
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
    </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Giorni estensione data fine contratto</DDTEXT>
+     <REPTEXT>Giorni estensione data fine contratto</REPTEXT>
+     <SCRTEXT_S>GG est.co</SCRTEXT_S>
+     <SCRTEXT_M>GG estens. contr.</SCRTEXT_M>
+     <SCRTEXT_L>Giorni estensione fine contratto</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

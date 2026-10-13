@@ -23,10 +23,10 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Luogo di nascita.</DDTEXT>
-     <SCRTEXT_S>lg. nasc.</SCRTEXT_S>
-     <SCRTEXT_M>luogo di nascita</SCRTEXT_M>
-     <SCRTEXT_L>luogo di nascita</SCRTEXT_L>
+     <DDTEXT>Luogo nascita</DDTEXT>
+     <SCRTEXT_S>Luogo nas.</SCRTEXT_S>
+     <SCRTEXT_M>Luogo nascita</SCRTEXT_M>
+     <SCRTEXT_L>Luogo nascita</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

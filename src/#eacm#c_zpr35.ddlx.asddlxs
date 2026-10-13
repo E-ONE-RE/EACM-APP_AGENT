@@ -9,6 +9,17 @@ annotate entity /EACM/C_Zpr35 with
   @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
   Zcdaz;
 
+  @UI.identification: [ {
+    position: 25
+  } ]
+  @UI.lineItem: [ {
+    position: 25
+  } ]
+  @UI.selectionField: [ {
+    position: 25
+  } ]
+  Name1;
+  
   @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
   Zdtfr;
 

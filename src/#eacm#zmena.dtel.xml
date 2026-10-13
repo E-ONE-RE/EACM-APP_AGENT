@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Matricola enasarco</DDTEXT>
-     <REPTEXT>Matricola enasarco</REPTEXT>
-     <SCRTEXT_S>Matr.Enas.</SCRTEXT_S>
-     <SCRTEXT_M>Matricola enasarco</SCRTEXT_M>
-     <SCRTEXT_L>Matricola enasarco</SCRTEXT_L>
+     <DDTEXT>Albo ENASARCO</DDTEXT>
+     <REPTEXT>Albo ENASARCO</REPTEXT>
+     <SCRTEXT_S>ENASARCO</SCRTEXT_S>
+     <SCRTEXT_M>Albo ENASARCO</SCRTEXT_M>
+     <SCRTEXT_L>Albo ENASARCO</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

@@ -1,17 +1,19 @@
-CLASS LHC_/EACM/I_ZPRCN DEFINITION INHERITING FROM CL_ABAP_BEHAVIOR_HANDLER.
+CLASS lhc_/eacm/i_zprcn DEFINITION INHERITING FROM cl_abap_behavior_handler.
   PRIVATE SECTION.
     METHODS:
-      GET_GLOBAL_AUTHORIZATIONS FOR GLOBAL AUTHORIZATION
+      get_global_authorizations FOR GLOBAL AUTHORIZATION
         IMPORTING
-           REQUEST requested_authorizations FOR /eacm/iZprcn
+        REQUEST requested_authorizations FOR /eacm/iZprcn
         RESULT result.
     METHODS:
       validateContractDates FOR VALIDATE ON SAVE
-        IMPORTING keys FOR /eacm/iZprcn~validateContractDates.
+        IMPORTING keys FOR /eacm/iZprcn~validateContractDates,
+      clearZdtconf FOR DETERMINE ON MODIFY
+       keys FOR /eacm/iZprcn~clearZdtconf.
 ENDCLASS.
 
-CLASS LHC_/EACM/I_ZPRCN IMPLEMENTATION.
-  METHOD GET_GLOBAL_AUTHORIZATIONS.
+CLASS lhc_/eacm/i_zprcn IMPLEMENTATION.
+  METHOD get_global_authorizations.
   ENDMETHOD.
 
   METHOD validateContractDates.
@@ -76,4 +78,27 @@ CLASS LHC_/EACM/I_ZPRCN IMPLEMENTATION.
       ENDIF.
     ENDLOOP.
   ENDMETHOD.
+
+  METHOD clearZdtconf.
+
+    READ ENTITIES OF /eacm/i_zprcn IN LOCAL MODE
+      ENTITY /eacm/iZprcn
+        FIELDS ( Zdatamin )
+        WITH CORRESPONDING #( keys )
+      RESULT DATA(lt_data).
+
+    MODIFY ENTITIES OF /eacm/i_zprcn IN LOCAL MODE
+      ENTITY /eacm/iZprcn
+        UPDATE FIELDS ( Zdtconf )
+        WITH VALUE #(
+          FOR row IN lt_data
+          WHERE ( Zdatamin IS NOT INITIAL )
+          (
+            %tky    = row-%tky
+            Zdtconf = VALUE #( )
+          )
+        ).
+
+  ENDMETHOD.
+
 ENDCLASS.

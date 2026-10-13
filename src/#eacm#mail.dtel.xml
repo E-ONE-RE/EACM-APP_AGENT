@@ -25,10 +25,10 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Indirizzo mail in C/C</DDTEXT>
+     <DDTEXT>Indirizzo e-mail per C/C</DDTEXT>
      <REPTEXT>Indirizzo mail in C/C</REPTEXT>
      <SCRTEXT_S>IndirizzoM</SCRTEXT_S>
-     <SCRTEXT_M>Indirizzo mail C/C</SCRTEXT_M>
+     <SCRTEXT_M>Indirizzo mail CC</SCRTEXT_M>
      <SCRTEXT_L>Indirizzo mail in C/C</SCRTEXT_L>
     </item>
    </DD04_TEXTS>

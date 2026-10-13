@@ -14,7 +14,7 @@
     "appId": "zeacm_agent"
   },
   "navigation": {
-    "targetMappingId": "UI5R_73F4D78D6230FF41DED3DCCE8FF7598FF0FF1E1F_TM",
+    "targetMappingId": "/EACM/AGENT_APP_UI5R_TM",
     "semanticObject": "EACMAgent",
     "action": "manage",
     "desktop": true,
@@ -23,7 +23,7 @@
   },
   "tiles": [
     {
-      "id": "UI5R_73F4D78D6230FF41DED3DCCE8FF7598FF0FF1E1F_AL",
+      "id": "/EACM/AGENT_APP_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {

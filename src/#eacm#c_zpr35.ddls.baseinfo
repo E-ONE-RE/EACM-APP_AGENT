@@ -3,7 +3,8 @@
 {
 "FROM":
 [
-"/EACM/I_ZPR35"
+"/EACM/I_ZPR35",
+"/EACM/I_ZPRAA"
 ],
 "ASSOCIATED":
 [],

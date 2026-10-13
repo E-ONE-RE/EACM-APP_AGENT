@@ -1,14 +1,14 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Manage Agent Master Data",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Agent management"
+    "targetMappingTitle": "Agent Master"
   },
   "ui5AppDetails": {
     "appId": "eacm.app.zpraa"
@@ -23,11 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_932578EC60EDB1C08A82D7BB71160CC8DDBCF32A_AL",
+      "id": "/EACM/ZPRAA_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Agent management"
+        "title": "Agent Master",
+        "subtitle": "ZPRAA",
+        "icon": "sap-icon://user-settings"
       }
     }
   ]
