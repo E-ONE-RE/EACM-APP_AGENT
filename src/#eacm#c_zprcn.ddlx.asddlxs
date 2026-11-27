@@ -226,17 +226,17 @@ annotate view /EACM/C_ZPRCN with
   //  } ]
   Zpan4;
 
-  @UI.identification: [ {
-    position: 160
-  } ]
-  //  @UI.lineItem: [ {
-  //    position: 160
-  //  } ]
-  //  @UI.selectionField: [ {
-  //    position: 160
-  //  } ]
-  @UI.fieldGroup: [{ qualifier: 'AdditionData', position: 20 }]
-  Zsind;
+@EndUserText.label: 'FISC'
+@UI.identification: [{
+  position: 160,
+  label: 'FISC'
+}]
+@UI.fieldGroup: [{
+  qualifier: 'AdditionData',
+  position: 20,
+  label: 'FISC'
+}]
+Zsind;
 
   @UI.identification: [ {
     position: 170

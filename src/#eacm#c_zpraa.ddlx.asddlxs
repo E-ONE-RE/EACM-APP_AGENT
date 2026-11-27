@@ -13,14 +13,32 @@ annotate entity /EACM/C_ZPRAA with
     { id: 'OtherData',  type: #FIELDGROUP_REFERENCE,     label: 'Other Data',       position: 30, targetQualifier: 'Other' },
     { id: 'Members',    type: #LINEITEM_REFERENCE,       label: 'Member Data',      position: 40, targetElement: '_Member' },
     { id: 'AgentCo',    type: #LINEITEM_REFERENCE,       label: 'Agent/Company',    position: 50, targetElement: '_CompanyAssignment' },
-    { id: 'Mandates',   type: #LINEITEM_REFERENCE,       label: 'Mandates',         position: 60, targetElement: '_Mandate' },
+    { id: 'Mandates', type: #LINEITEM_REFERENCE, label: 'Enasarco registration number', position: 60, targetElement: '_Mandate' },   
     { id: 'Contracts',  type: #LINEITEM_REFERENCE,       label: 'Contracts',        position: 65, targetElement: '_Contract' },
     { id: 'Admin',      type: #FIELDGROUP_REFERENCE,     label: 'Administration',   position: 70, targetQualifier: 'Admin' }
   ]
 
-  @UI: { lineItem: [{ position: 10, importance: #HIGH }],
-         identification: [{ position: 10 }],
-         selectionField: [{ position: 10 }] }
+  @UI: {
+    lineItem: [
+      { position: 10, importance: #HIGH },
+      { position: 100, type: #FOR_ACTION,
+        dataAction: 'Suspend', label: 'Suspend' },
+      { position: 110, type: #FOR_ACTION,
+        dataAction: 'Reactivate', label: 'Reactivate' },
+      { position: 120, type: #FOR_ACTION,
+        dataAction: 'Cancel', label: 'Deactivate' }
+    ],
+    identification: [
+      { position: 10 },
+      { position: 100, type: #FOR_ACTION,
+        dataAction: 'Suspend', label: 'Suspend' },
+      { position: 110, type: #FOR_ACTION,
+        dataAction: 'Reactivate', label: 'Reactivate' },
+      { position: 120, type: #FOR_ACTION,
+        dataAction: 'Cancel', label: 'Deactivate' }
+    ],
+    selectionField: [{ position: 10 }]
+  }
   @EndUserText.label: 'Agent Code'
   Zcdaz;
 

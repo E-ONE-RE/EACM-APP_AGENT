@@ -20,10 +20,30 @@ define root view entity /EACM/C_ZPRCN
   key Zcdaz,
   key Bukrs,
   key Zcdco,
-  Ztman,
+ 
+ @Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZTMAN_VH',
+    element: 'Ztman'
+  },
+  useForValidation: true
+}]
+Ztman,
+ 
   Zdtin,
   Zdtfi,
-  Ztprv,
+  
+  
+@Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZTPRV_VH',
+    element: 'Ztprv'
+  },
+  useForValidation: true
+}]
+Ztprv,
+  
+  
   Zsca1,
   Zpan1,
   Zsca2,
@@ -36,7 +56,16 @@ define root view entity /EACM/C_ZPRCN
   Zaasc,
   Zapnc,
   Zstre,
-  Zsubt,
+ 
+@Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZSUBT_VH',
+    element: 'Zsubt'
+  },
+  useForValidation: true
+}]
+Zsubt,
+
   Zsubt2,
   Zaucr,
   Zdtcr,
@@ -47,12 +76,41 @@ define root view entity /EACM/C_ZPRCN
   Zprsc,
   Zpan5,
   Znonc,
-  Zclpr1,
+  
+  @Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZCLPR_VH',
+    element: 'Zclpr'
+  },
+  additionalBinding: [{
+    element: 'Bukrs',
+    localElement: 'Bukrs',
+    usage: #FILTER
+  }],
+  useForValidation: true
+}]
+Zclpr1,
+  
   @Semantics: {
     amount.currencyCode: 'Waers'
   }
   Zimpf1,
-  Zclpr2,
+  
+  
+@Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZCLPR_VH',
+    element: 'Zclpr'
+  },
+  additionalBinding: [{
+    element: 'Bukrs',
+    localElement: 'Bukrs',
+    usage: #FILTER
+  }],
+  useForValidation: true
+}]
+Zclpr2,
+  
   @Semantics: {
     amount.currencyCode: 'Waers'
   }
@@ -77,11 +135,31 @@ define root view entity /EACM/C_ZPRCN
   Zggest,
   Erdat,
   Znfxa,
-  Ztprv2,
+  
+  
+@Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZTPRV_VH',
+    element: 'Ztprv'
+  },
+  useForValidation: true
+}]
+Ztprv2,
+  
+
   ZtprvPec,
   ZtprvPec2,
   ZtprvMm2,
-  Zfiscmtp,
+  
+  @Consumption.valueHelpDefinition: [{
+  entity: {
+    name: '/EACM/I_ZFISCMTP_VH',
+    element: 'Zfiscmtp'
+  },
+  useForValidation: true
+}]
+Zfiscmtp,
+  
   @Consumption: {
     valueHelpDefinition: [ {
       entity.element: 'Currency',
