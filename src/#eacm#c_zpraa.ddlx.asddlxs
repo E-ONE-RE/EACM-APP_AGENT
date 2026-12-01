@@ -63,6 +63,9 @@ annotate entity /EACM/C_ZPRAA with
          identification: [{ position: 50 }],
          selectionField: [{ position: 50 }] }
   @EndUserText.label: 'Customer'
+  @Consumption.valueHelpDefinition: [
+    { entity: { name: '/EACM/I_BUSINESS_PARTNER_C', element: 'BusinessPartner' } , useForValidation: true }
+  ]
   Kunnr;
 
   @UI: { identification: [{ position: 60 }] }
@@ -106,6 +109,9 @@ annotate entity /EACM/C_ZPRAA with
 
   @UI: { fieldGroup: [{ qualifier: 'Other', position: 10 }] }
   @EndUserText.label: 'Vendor'
+  @Consumption.valueHelpDefinition: [
+    { entity: { name: '/EACM/I_BUSINESS_PARTNER_C', element: 'BusinessPartner' } , useForValidation: true }
+  ]
   Lifnr;
 
   @UI: { fieldGroup: [{ qualifier: 'Other', position: 20 }] }
@@ -118,6 +124,9 @@ annotate entity /EACM/C_ZPRAA with
 
   @UI: { fieldGroup: [{ qualifier: 'Other', position: 40 }] }
   @EndUserText.label: 'Sales Organization'
+  @Consumption.valueHelpDefinition: [
+    { entity: { name: '/EACM/I_TVKO', element: 'Vkorg' } , useForValidation: true }
+  ]
   Vkorg;
 
   @UI: { fieldGroup: [{ qualifier: 'Other', position: 50 }] }

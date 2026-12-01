@@ -141,11 +141,26 @@ CLASS lhc_zpraa IMPLEMENTATION.
   METHOD validateagentfields.
     READ ENTITIES OF /eacm/i_zpraa IN LOCAL MODE
       ENTITY zpraa
-      FIELDS ( zcdaz ztpag ztsoc zsena vkbur vkgrp )
+      FIELDS ( zcdaz ztpag ztsoc zsena vkbur vkgrp Vkorg Kunnr Lifnr )
       WITH CORRESPONDING #( keys )
       RESULT DATA(agents).
 
     LOOP AT agents INTO DATA(agent).
+
+      "verifica degli ultimi 4 caratteri
+     IF agent-Zcdaz IS NOT INITIAL AND agent-Vkorg IS NOT INITIAL AND strlen( agent-zcdaz ) > 4.
+      DATA(zcdaz_length) = strlen( agent-zcdaz ) - 4.
+      IF agent-zcdaz+zcdaz_length <> agent-Vkorg.
+        APPEND VALUE #(
+          %tky = agent-%tky
+          %msg = new_message_with_text( severity = if_abap_behv_message=>severity-error
+                                        text = 'Agent code does not contain S.Org. in its last 4 characters.' )
+          %element-ztsoc = if_abap_behv=>mk-on
+        ) TO reported-zpraa.
+        APPEND VALUE #( %tky = agent-%tky ) TO failed-zpraa.
+      ENDIF.
+    ENDIF.
+
       IF agent-ztpag IS NOT INITIAL.
         SELECT SINGLE @abap_true FROM /eacm/zpr02
           WHERE ztpag = @agent-ztpag
@@ -187,6 +202,37 @@ CLASS lhc_zpraa IMPLEMENTATION.
         ) TO reported-zpraa.
         APPEND VALUE #( %tky = agent-%tky ) TO failed-zpraa.
       ENDIF.
+
+      if agent-Vkorg is INITIAL.
+        APPEND VALUE #(
+          %tky = agent-%tky
+          %msg = new_message_with_text( severity = if_abap_behv_message=>severity-error
+                                        text = 'Sales Org. Mandatory' )
+          %element-ztsoc = if_abap_behv=>mk-on
+        ) TO reported-zpraa.
+        APPEND VALUE #( %tky = agent-%tky ) TO failed-zpraa.
+      endif.
+
+      if agent-Kunnr is INITIAL.
+        APPEND VALUE #(
+          %tky = agent-%tky
+          %msg = new_message_with_text( severity = if_abap_behv_message=>severity-error
+                                        text = 'Customer Mandatory' )
+          %element-ztsoc = if_abap_behv=>mk-on
+        ) TO reported-zpraa.
+        APPEND VALUE #( %tky = agent-%tky ) TO failed-zpraa.
+      endif.
+
+      if agent-Lifnr is INITIAL.
+        APPEND VALUE #(
+          %tky = agent-%tky
+          %msg = new_message_with_text( severity = if_abap_behv_message=>severity-error
+                                        text = 'Supplier Mandatory' )
+          %element-ztsoc = if_abap_behv=>mk-on
+        ) TO reported-zpraa.
+        APPEND VALUE #( %tky = agent-%tky ) TO failed-zpraa.
+      endif.
+
     ENDLOOP.
   ENDMETHOD.
 
