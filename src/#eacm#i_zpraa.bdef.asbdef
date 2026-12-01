@@ -87,11 +87,11 @@ authorization master ( global )
   association _Member { create; with draft; }
   association _CompanyAssignment { internal create; with draft; }
 
-  determination setCustomerNames on modify
-  { create; field Kunnr; }
+  determination setAgentNames on modify
+  { create; field Lifnr; }
 
   side effects
-  { field Kunnr affects field Name1; }
+  { field Lifnr affects field Name1; }
 
 }
 

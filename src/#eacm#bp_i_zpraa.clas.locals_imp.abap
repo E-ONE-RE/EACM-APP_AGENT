@@ -14,8 +14,8 @@ CLASS lhc_zpraa DEFINITION INHERITING FROM cl_abap_behavior_handler.
       IMPORTING keys FOR zpraa~validatemembers.
     METHODS get_global_authorizations FOR GLOBAL AUTHORIZATION
       IMPORTING REQUEST requested_authorizations FOR zpraa RESULT result.
-    METHODS setcustomernames FOR DETERMINE ON MODIFY
-       keys FOR zpraa~setcustomernames.
+    METHODS setAgentNames FOR DETERMINE ON MODIFY
+       keys FOR zpraa~setAgentNames.
 ENDCLASS.
 
 CLASS lhc_zpraa IMPLEMENTATION.
@@ -317,12 +317,12 @@ CLASS lhc_zpraa IMPLEMENTATION.
     result-%delete = if_abap_behv=>auth-allowed.
   ENDMETHOD.
 
-  METHOD setCustomerNames.
+  METHOD setAgentNames.
 
     "Legge KUNNR dal buffer RAP, quindi funziona anche sul draft
     READ ENTITIES OF /eacm/i_zpraa IN LOCAL MODE
       ENTITY zpraa
-        FIELDS ( kunnr )
+        FIELDS ( Lifnr )
         WITH CORRESPONDING #( keys )
       RESULT DATA(agents).
 
@@ -334,12 +334,12 @@ CLASS lhc_zpraa IMPLEMENTATION.
 
     LOOP AT agents ASSIGNING FIELD-SYMBOL(<agent>).
 
-      <agent>-kunnr = |{ <agent>-kunnr ALPHA = IN }|.
+      <agent>-Lifnr = |{ <agent>-Lifnr ALPHA = IN }|.
 
       "Versione per S/4HANA on-premise/private cloud
       SELECT SINGLE FROM /eacm/bp_cache
         FIELDS business_partner, first_name, last_name
-        WHERE business_partner = @<agent>-kunnr
+        WHERE business_partner = @<agent>-lifnr "@<agent>-kunnr
         INTO @DATA(lv_customers).
       IF sy-subrc = 0.
         <agent>-name1 = lv_customers-first_name && lv_customers-last_name.
